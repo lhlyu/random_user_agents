@@ -1,3 +1,7 @@
+## 1.0.31
+
+- user agent data update
+
 ## 1.0.30
 
 - user agent data update
